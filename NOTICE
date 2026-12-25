@@ -1,0 +1,9 @@
+rusty_rtos_control
+Copyright 2026 Remade With Rust
+
+Parts of this software were derived from version 0.1.1 of a control-systems
+library, Copyright COOLJAPAN OU (Team Kitasan), used under the Apache License,
+Version 2.0. The parts are the PI law, the motor reference frames, space-vector
+modulation, the current, speed and position loops, the rate divider and the
+overrun monitor. All of them have been changed; docs/plans/rusty_rtos_control.md
+says how.
